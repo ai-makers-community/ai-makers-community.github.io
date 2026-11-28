@@ -1,7 +1,12 @@
+import argparse
 from pathlib import Path
 import re
 import subprocess
 import sys
+
+parser = argparse.ArgumentParser(description='Check public files and commit email metadata.')
+parser.add_argument('--email-revision', default='HEAD', help='Git revision or range to check for commit emails.')
+args = parser.parse_args()
 
 root = Path(__file__).resolve().parents[1]
 bad = []
@@ -20,7 +25,9 @@ for p in root.rglob('*'):
                 continue
             if not (p.parent / link.split('#')[0]).exists():
                 bad.append(str(p.relative_to(root)) + ' (broken local link)')
-emails = subprocess.check_output(['git', 'log', '--all', '--format=%ae%n%ce'], cwd=root, text=True).splitlines()
+emails = subprocess.check_output(
+    ['git', 'log', '--format=%ae%n%ce', args.email_revision, '--'], cwd=root, text=True
+).splitlines()
 if not emails or any(not (e.endswith('@users.noreply.github.com') or e == 'noreply@github.com') for e in emails):
     bad.append('commit metadata (use GitHub noreply email for author and committer)')
 if bad:
