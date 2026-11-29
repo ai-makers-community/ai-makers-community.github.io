@@ -14,4 +14,4 @@ URL: https://ai-makers-community.github.io/website/
 
 ## 디자인
 
-시각 방향과 Exa로 찾은 디자인 스킬의 적용 내용은 [디자인 문서](docs/DESIGN.md)를 참고하세요. 그래픽과 파비콘은 로컬 SVG/CSS이며 외부 리소스를 요청하지 않습니다.
+시각 방향과 Exa로 찾은 디자인 스킬의 적용 내용은 [디자인 문서](docs/DESIGN.md)를 참고하세요. 일러스트는 로컬 WebP, 파비콘은 로컬 SVG로 제공합니다.
