@@ -897,8 +897,6 @@ h2 {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 6 / 5;
-  object-fit: cover;
 }
 .archive-link {
   justify-self: start;
@@ -906,9 +904,4 @@ h2 {
 .community-statement,
 .participation-section {
   border-block: 1px solid var(--line);
-}
-@media (max-width: 800px) {
-  .studio-art {
-    aspect-ratio: 3 / 2;
-  }
 }
