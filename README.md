@@ -2,7 +2,9 @@
 
 AMC의 공개 홈페이지입니다. `main`의 루트 정적 파일을 GitHub Pages로 게시합니다.
 
-URL: https://ai-makers-community.github.io/website/
+URL: https://ai-makers-community.github.io/
+
+이전 `/website/` 주소에서 접속하면 새 홈페이지로 이동합니다.
 
 빌드 의존성·외부 폰트·분석 도구·회원 데이터 수집이 없습니다. `.nojekyll`로 정적 HTML을 제공합니다. 문서 검사는 기본 Linux 실행기와 읽기 전용 토큰을 사용합니다.
 
