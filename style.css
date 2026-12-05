@@ -905,3 +905,15 @@ h2 {
 .participation-section {
   border-block: 1px solid var(--line);
 }
+
+.meetup-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-block: 16px;
+  border-radius: 8px;
+}
+
+.meetup-registration {
+  margin-top: 16px;
+}
